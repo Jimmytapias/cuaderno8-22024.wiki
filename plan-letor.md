@@ -1,6 +1,7 @@
 la portada del libro
 
 
+![image](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/2deb01e8-f1f9-4555-9ba0-614e9ca16102)
 
 
 
