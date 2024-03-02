@@ -1,0 +1,40 @@
+la portada del libro
+
+
+![image](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/2deb01e8-f1f9-4555-9ba0-614e9ca16102)
+
+
+
+
+
+
+fecha  25 de enero del 2024 semana 1
+1  nos enseña a luchar para salir de nuestros problemas y asi superarnos  y seguir  adelante olvidando  el pasado 
+.la soledawd 
+. la valentia
+. la lucha contra la adversidad 
+.  en la obra del pantano en los problemas y si nos hundimos   y sera dificil salir  y no sera facil 
+
+Lunes 5 de febrero del 2024 semana 3
+Plan lector 
+En que piensas  pregunto literalmente al verme repentinamente callado 
+Mi problema familiar era complejo pero lo hubiera sido menos si nubes  de atención  en que entonces  estaban  en vuelta  en un torbellino.
+
+12 de febrero del 2024 semana 4
+Listos tratando de pasarla  
+no mi amor
+Le toque un hombro pero me noto nerviosa y me agarro 
+
+19 de febrero del 2024 semana 5
+Plan lector
+Camine hasta la cama lentamente
+- me voy a vengar - con todos mis compañeros y susurré te juro que ésto no se va a quedar asi
+
+26 de febrero del 2024 semana 6
+Plan lector
+Desvalido que comprendía mi dolor y que sin tener culpa de nada era el culpable de todo...
+Me sentí madre por primera vez una madre sola haciendo un esfuerzo sobrehumano me puse de pie y fui al teléfono para contestar al papá de Martín
+- ¿Hola?
+- ¿Lisbeth?
+- Sí
+- Encontraron a mi hijo sumamente grave.
