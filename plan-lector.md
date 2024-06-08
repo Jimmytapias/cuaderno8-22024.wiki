@@ -38,3 +38,13 @@ Me sentí madre por primera vez una madre sola haciendo un esfuerzo sobrehumano 
 - ¿Lisbeth?
 - Sí
 - Encontraron a mi hijo sumamente grave.
+
+SEGUNDO PERIODO PLAN LECTOR 
+Semana 6 mayo del 2024 semana 5
+Plan lector
+Te ha dado a probar alguna sustancia es quizá el libro más fuerte de Carlos Cuauhtémoc Sánchez en él nos describe con la maldad y la venganza tratan de atraparnos
+
+13 de mayo del 2024 semana 6
+Plan lector
+No te entiendo me dijo hablamos convenido olvidar ese asunto y ahora quieres revivirlo 
+La brisa de mar las barato el largo cabello la miren temblando con la carta  con  la carta de mi hermana en era Mano
