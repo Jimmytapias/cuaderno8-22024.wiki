@@ -42,7 +42,7 @@ Me sentí madre por primera vez una madre sola haciendo un esfuerzo sobrehumano 
 SEGUNDO PERIODO PLAN LECTOR 
 Semana 6 mayo del 2024 semana 5
 Plan lector
-Te ha dado a probar alguna sustancia es quizá el libro más fuerte de Carlos Cuauhtémoc Sánchez en él nos describe con la maldad y la venganza tratan de atraparnos
+Te ha dado a probar alguna sustancia es quizá el libro más fuerte de Carlos Cuauhtémoc Sánchez en él nos describe con la maldad y la venganza tratan de atrapar
 
 13 de mayo del 2024 semana 6
 Plan lector
