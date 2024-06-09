@@ -14,5 +14,8 @@
 4 contribuyen combatir los efectos del calentamiento global y del cambio climático 
 Tarea cuál considera usted que es una fuente de energía que más se consume por qué            solución                             
  el conjunto El fósiles representa el 84,7% de total de energía primaria 
-![IMG_20240609_133744_769](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/d2fc2f41-9c9a-4b1b-b3f8-7a9ba36d263d)
+![IMG_20240609_133744_769](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/d2fc2f41-9c9a-4b1b-b3f8-7a9ba36d263d)  
+29 de abril del 2024 dibujo técnico dibujo artístico 
+![IMG_20240609_133757_868](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/3904da3e-c840-46cb-82dc-00563d5aaf64)
+
 
