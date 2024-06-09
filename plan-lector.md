@@ -48,3 +48,13 @@ Te ha dado a probar alguna sustancia es quizá el libro más fuerte de Carlos Cu
 Plan lector
 No te entiendo me dijo hablamos convenido olvidar ese asunto y ahora quieres revivirlo 
 La brisa de mar las barato el largo cabello la miren temblando con la carta  con  la carta de mi hermana en era Mano
+
+20 de mayo del 2024 semana 7
+Plan lector 
+Hundirse porque piensas que se ha hundido no sé tal vez estoy malinterpretando las cosas o mezclas 
+
+27 de mayo del 2024 semana 8 
+Plan lector 
+Las pesadillas han vuelto así sitio lentamente lo sé camine hacia ella son demasiado reales a  otra vez 
+ 
+
