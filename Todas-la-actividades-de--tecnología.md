@@ -67,6 +67,68 @@ urbano.![IMG_20240610_124444_610](https://github.com/Jimmytapias/cuaderno8-22024
 mecánico.
 ![IMG_20240610_124448_782](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/993b0367-d2db-42f4-902d-7f9d111b55d9)
 
+El boceto también se le denomina espacio bosquejo clocklis boraborn y c puede trabajar en temperatura arquitectura tecnología et6 en incluyen las pruebas o intentos previstos previos que antes de diseño definitivo de la obra
+![tarea](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/ed054507-6741-446f-888a-1bce5619cda7)
+
+Características de un boceto 
+Rápidas poco trabajo poco detallista dado que vos dar una impresión por da por venir 
+
+Llueven a hacerle a mano alzado además suelen no Erika educar educarse de demasiado recursos no definidos 
+Debe de haber de un folleto de una vara final más o menos distintos feliz no suelen demasiado diferentes de la la moralidad de menos en los se refieren
+Cuáles son los tipos de folleto 
+1 . Consiste en la precisión en la primer en la hora 
+2 foseto con precisión se entiende como un osito a la muy desarrollado la calidad y la comprensión 
+3.  Folleto durmiendo . Fácilmente de la hora final en la a puede apreciar los detalles 
+
+ Un teléfono también conocido como arquitectónico con cormo de televisor es un apodado electrónico que permite recibir y representa y reproducir señales de televisión
+
+![WhatsApp Image 2024-06-10 at 1 15 30 PM](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/7f0d2a30-2eda-4f0c-b6c4-e3bde06c2cd7)
+
+![WhatsApp Image 2024-06-10 at 1 15 47 PM](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/46b6295c-8966-43ea-8154-8d8fcbb5902d)
+
+Tarea 
+Traer un boceto del libro que esté leyendo
+
+![WhatsApp Image 2024-06-10 at 1 30 50 PM](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/07e3b795-9246-4b48-b907-35ec1879fc70)
+
+27 de mayo 
+Consulta 
+1 Qué son los diagramas en dibujo técnico
+2 Qué tipos de diagrama existen 
+3 cuáles son las ventajas que existen en el dibujo técnico 
+
+Solución 
+
+1 .  Los diagramas en el dibujo técnico son reflexivamente gráficas que se utilizan para comunicar información técnica de manera clara y precisa pueden incluir diagramas de fluj
+2 
+1.Diagramadeflujo:Representación visual de procesos o al
+2 Diagrama de Gantt: Calendario de actividades en formato gráfico
+3 Diagrama de Ishikawa: Identificación de causas de un problema. 4
+4 Diagrama de Pareto: Gráfico de barras para priorizar causas
+5 Diagrama de Venn: Representación de relaciones entre conjuntos.
+6 Diagrama de causa y efecto: Relación
+7 Diagrama de PERT: Organiza tareas y tiempos de una
+Diagrama de árbol: Estructura jerárquica o de
+9 Diagrama de torta: Gráfico circular
+10 Diagrama de rojo: Representa
+3 Comunicación Clara 
+estándares internacionales  
+ detalle y precisión documentación y registro reducción de errores
+ facilidad de reproducción
 
 
+0 de mayo del 2024 
+Cuál es el formato bit o 10 pose utiliza Por qué se utiliza ejemplos 
+Solución 
+Los los formatos dll pueden variar dependiendo del contexto en el que se utilicen algunos ejemplos como comunes de formatos  dll  incluyen: 
+1.Hdl utilizados para describir la estructura y el comportamiento de sistemas digitales
+2.  Utilizado en el diseño especificación de sistemas de telecomunicaciones 
+3.  Componentes descripción utilizado para describir componentes electrónicos y sus características
 
+![WhatsApp Image 2024-06-10 at 2 27 23 PM](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/037ffe50-6b70-4f50-b7c5-fc0e8413584e)
+
+tarea 
+Qué es un cuadro sinóptico 
+Dibuja un cuadro sinóptico y sus características 
+Solucion 
+1 un cuadro sinóptico es una forma de arte que implica movimientos real o sí o prohibido en términos más especiales Se refiere a una obra de arte que incorpora elementos móviles o crea la ilusión de movimiento
