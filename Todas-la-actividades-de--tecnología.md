@@ -49,8 +49,25 @@ Semana 6 de mayo el 2024 semana 5
 
 Tarea: 
 Dibujar cinco dibujos de estos nombres que son:
-Arquitectónico. 
- topográfico. 
+Arquitectónico.
+![IMG_20240610_124417_638](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/6616dd55-f2ff-41db-9e5f-7a9f116d3eea)
+![IMG_20240610_124417_638](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/6616dd55-f2ff-41db-9e5f-7a9f116d3eea)
+ 
+ topográfico. ![IMG_20240610_124426_063](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/76b8d206-165b-4bad-9a7c-605f0e2e1a62)
+![IMG_20240610_124426_063](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/76b8d206-165b-4bad-9a7c-605f0e2e1a62)
+![Uploading IMG_20240610_124426_063.jpg…]()
+
 electrónico.
-urbano.
+![IMG_20240610_124440_238](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/32a68005-d42b-441e-ab44-8b49f831b0ad)
+![IMG_20240610_124440_238](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/32a68005-d42b-441e-ab44-8b49f831b0ad)
+
+
+urbano.![IMG_20240610_124444_610](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/37466a0b-acee-408a-bcb4-8aa8a0c9b6d7)
+![IMG_20240610_124444_610](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/37466a0b-acee-408a-bcb4-8aa8a0c9b6d7)
+
 mecánico.
+![IMG_20240610_124448_782](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/993b0367-d2db-42f4-902d-7f9d111b55d9)
+![IMG_20240610_124448_782](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/993b0367-d2db-42f4-902d-7f9d111b55d9)
+
+
+
