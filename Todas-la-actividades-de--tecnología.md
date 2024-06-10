@@ -12,6 +12,7 @@
  energia nuclear
 3 en conjunto el uso de combustible fósiles representa el  84,7% de total de energía primaria 
 4 contribuyen combatir los efectos del calentamiento global y del cambio climático 
+
 Tarea cuál considera usted que es una fuente de energía que más se consume por qué
            
  solución
@@ -132,3 +133,16 @@ Qué es un cuadro sinóptico
 Dibuja un cuadro sinóptico y sus características 
 Solucion 
 1 un cuadro sinóptico es una forma de arte que implica movimientos real o sí o prohibido en términos más especiales Se refiere a una obra de arte que incorpora elementos móviles o crea la ilusión de movimiento
+![WhatsApp Image 2024-06-10 at 3 34 45 PM](https://github.com/Jimmytapias/cuaderno8-22024/assets/158656082/bae05c4d-350a-4663-888d-550521142ec3)
+
+1 Estructura jerárquica: Organiza la información de lo general a lo específico.
+2 Claridad visual: Presenta la información de manera clara y ordenada.
+3 Uso de llaves: Utiliza llaves para agrupar conceptos relacionados.
+4 Brevedad: Emplea frases cortas o palabras clave.
+ 5 Conexiones lógicas: Establece relaciones claras entre los conceptos.
+6 Facilidad de lectura: Diseñado para ser fácil de entender a primera vista.
+7 Simplicidad: Evita detalles innecesarios, enfocándose en lo esencial.
+8 Organización espacial: Distribuye la información de manera equilibrada en el espacio disponible.
+9 Diferenciación de niveles: Usa diferentes niveles de indentación o sangría para distinguir categorías.
+10 Eficiencia informativa: Permite asimilar rápidamente grandes cantidades de información.
+
